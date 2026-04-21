@@ -342,5 +342,50 @@ namespace ConsoleApplication1
     }
 }
 
-//8. Comparador de Tres:
+//8. Comparador de Tres:    SIN TERMINAR
+
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+
+            Console.WriteLine("Primer numero:");
+            int primerNumero;
+            primerNumero = Convert.ToInt32(Console.ReadLine());
+
+            Console.WriteLine("Segundo numero");
+            int segundoNumero;
+            segundoNumero = Convert.ToInt32(Console.ReadLine());
+
+            Console.WriteLine("Tercer numero");
+            int tercerNumero;
+            tercerNumero = Convert.ToInt32(Console.ReadLine());
+
+
+
+            if(primerNumero>segundoNumero)
+            {
+                if(primerNumero>tercerNumero)
+                {
+                    Console.WriteLine("EL PRIMERO ES EL MAYOR");
+                }
+            }
+
+
+
+
+
+
+        }
+    }
+}
+
 
