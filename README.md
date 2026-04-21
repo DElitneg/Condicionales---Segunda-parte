@@ -219,3 +219,128 @@ namespace ConsoleApplication1
 
 // 5. Conversor de Segundos:
 
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+
+            Console.WriteLine("Segundos:");
+            int segundos;
+            segundos = Convert.ToInt32(Console.ReadLine());
+
+            int minutos;
+            minutos = segundos / 60;
+
+
+            int diferencia;
+            diferencia = segundos - minutos*60; 
+
+       
+            if(segundos<=60)
+            {
+                Console.WriteLine(segundos + " Segundos ");
+            }
+
+            else if(segundos>60)
+            {
+                Console.WriteLine(minutos + " Minutos y " + diferencia + " Segundos");
+            }
+
+
+
+        }
+    }
+}
+
+
+// 6. Sistema de Becas:
+
+
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+
+            Console.WriteLine("Promedio:");
+            int promedio;
+            promedio = Convert.ToInt32(Console.ReadLine());
+
+            Console.WriteLine("Kilometros de distancia de la casa a la facultad:");
+            int kms;
+            kms = Convert.ToInt32(Console.ReadLine());
+
+            if(promedio > 8 || kms > 50)
+            {
+                Console.WriteLine("Beca concedida");
+            }
+            else
+            {
+                Console.WriteLine("Beca rechazada");
+            }
+          
+
+
+        }
+    }
+}
+
+// 7. Cajero Automático:
+
+
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+
+            Console.WriteLine("Saldo actual:");
+            int saldo;
+            saldo = Convert.ToInt32(Console.ReadLine());
+
+            Console.WriteLine("Cuanto dinero desea retirar?");
+            int retiro;
+            retiro = Convert.ToInt32(Console.ReadLine());
+
+            if (retiro > saldo)
+            {
+                Console.WriteLine("Fondos insuficientes");
+            }
+
+            if(retiro%1000 == 0)
+            {
+                Console.WriteLine("Operacion completada");
+            }
+            else
+            {
+                Console.WriteLine("Solo billetes de 1000");
+            }
+
+        }
+    }
+}
+
+//8. Comparador de Tres:
+
