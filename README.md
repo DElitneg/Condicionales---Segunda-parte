@@ -369,23 +369,125 @@ namespace ConsoleApplication1
             int tercerNumero;
             tercerNumero = Convert.ToInt32(Console.ReadLine());
 
-
-
-            if(primerNumero>segundoNumero)
+         
+            if (tercerNumero >= primerNumero || tercerNumero >= segundoNumero)
             {
-                if(primerNumero>tercerNumero)
+                if (tercerNumero > segundoNumero && tercerNumero > primerNumero)
                 {
-                    Console.WriteLine("EL PRIMERO ES EL MAYOR");
+                    Console.WriteLine(tercerNumero+" es el mayor");
+                }               
+            }
+            if (segundoNumero >= primerNumero || segundoNumero >= primerNumero)
+            {
+                if (segundoNumero > tercerNumero && segundoNumero > primerNumero)
+                {
+                    Console.WriteLine(segundoNumero + " es el mayor");
                 }
+            }
+            if (primerNumero >= tercerNumero || primerNumero >= segundoNumero)
+            {
+                if (primerNumero > tercerNumero && primerNumero > segundoNumero)
+                {
+                    Console.WriteLine(primerNumero + " es el mayor");
+                }
+            }
+            if (segundoNumero == primerNumero && tercerNumero == segundoNumero)
+            {
+                Console.WriteLine(primerNumero + " es el mayor");
             }
 
 
+            // No encontré una forma corta de hacerlo anidado con else if sin que sea imposiblemente largo, y me cofundi
+        }
+    }
+}
 
+// 9. Chiqui Tapia 2.0 - Estacionamiento mejorado:
 
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication3
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+
+            Console.WriteLine("Cuantas horas dejo el auto en el estacionamiento?");
+
+            int horas;
+            horas = Convert.ToInt32(Console.ReadLine());
+
+            int extra;
+            extra = ((horas - 1) * 1600) + 4000;
+
+            if (horas <= 1)
+            {
+                Console.WriteLine("Debes 4000$");
+            }
+            else if (horas > 1)
+            {
+                Console.WriteLine("Debes "+extra);
+            }
 
 
         }
     }
 }
 
+10(20). Gestión de Inventario y Desperdicio:
 
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication3
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+
+            Console.WriteLine("Cantidad de facturas al inicio del dia");
+            int facturas;
+            facturas = Convert.ToInt32(Console.ReadLine());
+
+            Console.WriteLine("Cantidad de docenas completas vendidas");
+            int ventas;
+            ventas = Convert.ToInt32(Console.ReadLine());
+
+
+            Console.WriteLine("Precio por docena?");
+            int precio;
+            precio = Convert.ToInt32(Console.ReadLine());
+
+
+            int sobras;
+            sobras = facturas - (ventas * 12);
+
+            int recaudos;
+            recaudos = precio * ventas;
+
+
+            Console.WriteLine("Sobraron " + sobras + " facturas");
+            Console.WriteLine("Se recaudaron " + recaudos + "$ fondos");
+
+            if (sobras > 6)
+            {
+                Console.WriteLine("Alerta, exceso de produccion");
+            }
+
+            if (sobras < 6)
+            {
+                Console.WriteLine("Produccion estable");
+            }
+
+        }
+    }
+}
